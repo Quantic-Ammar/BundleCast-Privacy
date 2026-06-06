@@ -2,7 +2,7 @@
 
 **Last updated:** June 6, 2026
 
-This privacy policy describes how BundleCast ("we", "our", or "the app") handles your information when you use the **Bundled** mobile application (the "App").
+This privacy policy describes how BundleCast ("we", "our", or "the app") handles your information when you use the **BundleCast** mobile application (the "App").
 
 We take your privacy and your child's privacy seriously. The App is designed to minimise data collection by default.
 
